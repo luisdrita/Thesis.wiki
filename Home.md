@@ -1,3 +1,5 @@
+# Roadmap
+
 [15/02/18 - 15/09/18] Theoretical preparation; 
 
 [05/10/18] [1st EIT Health Students Workshop for Master of Technological Innovation in Health](https://www.eithealth.eu/-/a-workshop-for-students-on-eit-health-mtih) (Madrid, Spain). As a Master of Technological Innovation in Health student, I was invited to present a poster about my Master Thesis and to talk about my past academic achievements. During my speech, I was still able to suggest new ways of improving this European program, powered by EIT Health (a body of the EU). Bursary awarded;
