@@ -30,7 +30,7 @@
 
 [24/02/19] First results were obtained applying different benchmarking techniques;
 
-[01/03/19 - 03/03/19] [IMIM Industry & Innovation Day](http://eit-health.de/events/upcoming-events/imim-industry-innovation-day-2019/) (Mannheim, Germany). Poster presentation of master thesis to IMIM students (Heidelberg University, University Medical Center Groningen and Uppsala University students) and industry representatives (Roche, Merck, GeneWerk, EIT Health, Velabs, Cellzome, evid.one, EMBL...). Visit to Cubex 41 (start-up innovative center) was also included. Bursary awarded; 
+[01/03/19 - 03/03/19] [IMIM Industry & Innovation Day](http://eit-health.de/events/upcoming-events/imim-industry-innovation-day-2019/) (Mannheim, Germany). Poster presentation of master thesis to IMIM students (Heidelberg University, University Medical Center Groningen and Uppsala University students) and industry representatives (Roche, Merck, GeneWerk, EIT Health, Velabs, Cellzome, evid.one, EMBL...). Visit to Cubex 41 (startup innovation center) was also included. Bursary awarded; 
 
 [02/03/19] GN benchmark network algorithm corrected. It now accepts different mixing parameters and node degrees. JSON Zachary's karate club network created;
 
